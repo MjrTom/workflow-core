@@ -21,7 +21,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="SharpZipLib" Version="1.3.3" />
     <PackageReference Include="Squadron.PostgreSql" Version="0.17.0" />
+  <PackageReference Include="System.Net.Http" Version="4.3.4" />
+  <PackageReference Include="System.Text.Json" Version="6.0.10" />
+  <PackageReference Include="System.Text.RegularExpressions" Version="4.3.1" />
   </ItemGroup>
 
 </Project>
